@@ -1,0 +1,11 @@
+# Live Modification Note
+
+During the practical evaluation, I changed the failure limit in my OTA deployment program from 20% to 40%.
+
+I ran the failure test again. Two out of five pilot devices failed, resulting in a 40% failure rate.
+
+Since the failure rate was not greater than the new limit, the program allowed the pilot update to continue without rollback. The failed devices were marked as failed, and the remaining five devices were not updated.
+
+After demonstrating this change, I restored the original failure limit of 20% and ran the failure test again. The program correctly stopped the deployment and rolled back the pilot devices to firmware version 1.0.
+
+This confirmed that the failure threshold controls the rollback decision.

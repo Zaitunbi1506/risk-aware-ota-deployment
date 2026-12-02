@@ -1,0 +1,41 @@
+Timestamp,Test Case,Device ID,Firmware,Health,Failure Rate,Decision
+2026-12-02 20:18:09,failure,D01,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D02,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D03,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D04,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D05,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D06,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D07,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D08,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D09,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:18:09,failure,D10,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:19:14,normal,D01,2.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D02,2.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D03,2.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D04,2.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D05,2.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D06,1.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D07,1.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D08,1.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D09,1.0,healthy,0.0,Deployment can continue
+2026-12-02 20:19:14,normal,D10,1.0,healthy,0.0,Deployment can continue
+2026-12-02 20:20:54,failure,D01,2.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D02,2.0,failed,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D03,2.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D04,2.0,failed,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D05,2.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D06,1.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D07,1.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D08,1.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D09,1.0,healthy,40.0,Deployment can continue
+2026-12-02 20:20:54,failure,D10,1.0,healthy,40.0,Deployment can continue
+2026-12-02 20:22:03,failure,D01,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D02,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D03,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D04,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D05,1.0,rolled back,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D06,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D07,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D08,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D09,1.0,healthy,40.0,Deployment stopped
+2026-12-02 20:22:03,failure,D10,1.0,healthy,40.0,Deployment stopped

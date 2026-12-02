@@ -1,0 +1,17 @@
+I want to create a small Python project for my IoT lab assessment. My case study is Risk-aware OTA deployment, where firmware updates are given to IoT devices in stages to avoid problems if an update fails.
+
+Please help me write a simple Python 3 program that simulates this process.
+
+The program should create 10 virtual IoT devices, all starting with firmware version 1.0. It should update only the first five devices as a pilot group and check whether the update is successful.
+
+I need two test cases:
+- A normal test where all five pilot devices update successfully.
+- A failure test where two pilot devices fail during the update.
+
+If more than 20% of the pilot devices fail, the program should stop the deployment and roll back all five pilot devices to firmware version 1.0. The other five devices should remain unchanged.
+
+Please calculate the failure percentage, show the final firmware version and health status of every device, and save the results with a timestamp in a CSV file.
+
+Use only basic Python libraries. Keep the code simple and beginner-friendly, with meaningful variable names and comments that help me understand each step. I should be able to explain the code during my practical exam and make a small change to it when asked.
+
+This is only a simulation, so do not use real AWS credentials or perform actual firmware updates.
